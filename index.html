@@ -249,39 +249,104 @@
 
         </section>
 
-        <!-- CONTACT SECTION -->
-        <section class="contact section" id="contact">
+       
+<!-- CONTACT SECTION -->
+<section class="contact section" id="contact">
 
-            <div class="section-heading">
-                <p class="small-heading">LET'S CONNECT</p>
-                <h2>Have a Project in Mind?</h2>
+    <div class="section-heading">
+        <p class="small-heading">LET'S WORK TOGETHER</p>
+        <h2>Tell Us About Your Project</h2>
+        <p>
+            Have an idea? Share your requirements and let's
+            discuss how we can bring it to life.
+        </p>
+    </div>
+
+    <div class="enquiry-container">
+
+        <form id="enquiryForm" class="enquiry-form">
+
+            <div class="form-group">
+                <label for="customerName">Your Name *</label>
+                <input
+                    type="text"
+                    id="customerName"
+                    placeholder="Enter your name"
+                    required>
             </div>
 
-            <p class="contact-description">
-                Whether you need a professional website, creative
-                digital design or technical assistance, we're ready
-                to hear about your project.
+            <div class="form-group">
+                <label for="customerEmail">Email Address (Optional)</label>
+                <input
+                    type="email"
+                    id="customerEmail"
+                    placeholder="example@email.com">
+            </div>
+
+            <div class="form-group">
+                <label for="serviceType">Which service do you need? *</label>
+                <select id="serviceType" required>
+                    <option value="">Select a service</option>
+                    <option value="Website Development">Website Development</option>
+                    <option value="Digital Invitations">Digital Invitations</option>
+                    <option value="Posters and Graphics">Posters and Graphics</option>
+                    <option value="Technical Assistance">Technical Assistance</option>
+                    <option value="Other Services">Other Services</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="budget">Your Estimated Budget</label>
+                <select id="budget">
+                    <option value="Not decided yet">Not decided yet</option>
+                    <option value="Below TSh 50,000">Below TSh 50,000</option>
+                    <option value="TSh 50,000 - 100,000">TSh 50,000 - 100,000</option>
+                    <option value="TSh 100,000 - 250,000">TSh 100,000 - 250,000</option>
+                    <option value="Above TSh 250,000">Above TSh 250,000</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="projectDetails">Tell Us About Your Project *</label>
+                <textarea
+                    id="projectDetails"
+                    rows="5"
+                    placeholder="Describe what you would like us to create..."
+                    required></textarea>
+            </div>
+
+            <button type="submit" class="whatsapp-button">
+                Submit Enquiry on WhatsApp →
+            </button>
+
+        </form>
+
+        <div class="enquiry-info">
+
+            <div class="whatsapp-icon">✆</div>
+
+            <h3>Let's Bring Your Idea to Life</h3>
+
+            <p>
+                Every great project begins with a conversation.
+                Share your idea and let's explore the possibilities.
             </p>
 
-            <div class="contact-card">
-                <div class="whatsapp-icon">✆</div>
+            <h4>Why Contact Evolve?</h4>
 
-                <h3>Let's talk on WhatsApp</h3>
+            <ul>
+                <li>Creative digital solutions</li>
+                <li>Responsive website development</li>
+                <li>Personalized project discussions</li>
+                <li>Friendly communication</li>
+            </ul>
 
-                <p>
-                    Tell us what you need and let's discuss
-                    how we can bring your idea to life.
-                </p>
+        </div>
 
-                <a
-                    href="https://wa.me/255753510981?text=Hello%20Evolve%20Digital%20Studio!%20I%20would%20like%20to%20enquire%20about%20your%20services."
-                    class="whatsapp-button"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    Chat With Us on WhatsApp →
-                </a>
-            </div>
-        </section>
+    </div>
+
+</section>
+
 
     </main>
 
